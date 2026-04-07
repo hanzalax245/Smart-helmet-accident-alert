@@ -1,0 +1,16 @@
+# =============================================================================
+# requirements.txt — Smart Helmet Accident Alert System
+# Install with: pip install -r requirements.txt
+# =============================================================================
+
+# MQTT client library (Eclipse Paho)
+paho-mqtt==2.1.0
+
+# HTTP client (used by SMS service in production mode)
+requests==2.31.0
+
+# Optional: Twilio SDK (uncomment when using real SMS)
+# twilio==8.10.0
+
+# Optional: AWS SDK (uncomment when using AWS SNS for push alerts)
+# boto3==1.34.0
